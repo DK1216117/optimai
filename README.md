@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # OptimaAI — Gamified Productivity Planner & AI Daily Coach
 
 Welcome to **OptimaAI**, a modern SaaS-style productivity portal and task manager that combines priority categorization with a daily AI performance auditor, streak flame milestones, and role-playing game (RPG) level-up progression.
@@ -106,3 +107,7 @@ If you do not have live credentials, you can explore the premium plans instantly
 - **Subscriptions**: Set the **Sandbox Simulator** toggle to **ON** in the Pricing step to instantly upgrade to Pro Monthly/Yearly tiers.
 - **Payments**: If Sandbox is toggled **OFF**, you can input mock credit cards in Razorpay's test framework.
 - **AI Coach**: If no `GEMINI_API_KEY` is present, a high-fidelity local heuristic agent will evaluate your day, calculating accurate scores and compiling encouraging growth directions!
+=======
+# optimai
+OptimaAI - AI-powered productivity planner and daily performance coach with task management, habit tracking, gamification, achievements, and AI-driven insights.
+>>>>>>> 3429cc02c0fb30ce816c3a9472b2f9baf87ce8ec
